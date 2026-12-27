@@ -6,8 +6,8 @@
 
 | | ФИО | GitHub |
 |---|---|---|
-| Номер команды | | |
-| Студент 1 | | |
+| Номер команды | 1 | |
+| Студент 1 | Двумаров Азим | azimdvumarov71-lang |
 | Студент 2 | | |
 
 ## Условие
@@ -161,9 +161,9 @@ y = 9   ##########
 
 | Задача | Какие файлы изменили | Что добавили: класс, метод, свойство, строка |
 |---|---|---|
-| 1. Команда rest | | |
-| 2. Команда monsters | | |
-| 3. Команда sell N | | |
+| 1. Команда rest | Actions.cs, Game.cs, Commands.cs | метод Actions.Rest, case "rest", строка в help |
+| 2. Команда monsters | Renderer.cs, Game.cs, Commands.cs | метод Renderer.MonstersText, case "monsters", строка в help |
+| 3. Команда sell N | Shop.cs, Actions.cs, Game.cs, Commands.cs | методы Shop.Sell и Actions.Sell, case "sell", строка в help |
 
 ## Как выполнить
 

@@ -86,6 +86,24 @@ public static class Actions
         return item.Name + ": этот предмет нельзя использовать.";
     }
 
+    // Отдых: игрок восстанавливает 2 HP, но не выше максимума.
+    public static string Rest(Game game)
+    {
+        Player player = game.Player;
+        player.Heal(2);
+        return "Вы отдохнули. Здоровье: " + player.Health + ".";
+    }
+
+    // Продажа предмета номер number. Продавать можно, только стоя на клетке торговца.
+    public static string Sell(Game game, int number)
+    {
+        Player player = game.Player;
+        if (!game.Map.IsShop(player.X, player.Y))
+            return "Торговца здесь нет. Он стоит на клетке $.";
+
+        return game.Shop.Sell(player, number);
+    }
+
     // Покупка товара номер number. Покупать можно, только стоя на клетке торговца.
     public static string Buy(Game game, int number)
     {
